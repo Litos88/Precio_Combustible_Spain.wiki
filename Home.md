@@ -2,7 +2,7 @@
 
 Este proyecto lo realizamos Carlos Herrero y Montse Rodriguez, dos estudiantes de la UOC (Universitat Oberta de Catalunya).
 
-El proyecto Precios Combustibles Spain pretende recoger los precios de los combustibles en España y analizarlos para sacar estadísticas, agrupaciones u otros fénómenos que se puedan observar combinándolos con otros datos y en ningún caso se pretende utilizar estos datos con fines comerciales.
+El proyecto Precios Combustibles Spain pretende recoger los precios de los combustibles en España y analizarlos para sacar estadísticas, agrupaciones u otros fenómenos que se puedan observar combinándolos con otros datos y en ningún caso se pretende utilizar estos datos con fines comerciales.
 
 En una primera etapa, planteamos coger los datos de las estaciones de servicio ubicadas en Barcelona, dejando demostrado que se pueden obtener los datos de los combustibles actualizados diariamente. Gasolineras_Barcelona.
 
